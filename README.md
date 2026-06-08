@@ -28,3 +28,7 @@ The goal of this project is to group customers into different clusters so that b
 - Real-time customer segmentation
 - Advanced clustering techniques
 - Customer recommendation system
+
+## Results
+
+The K-Means algorithm successfully segmented customers into different groups based on spending behavior and transaction patterns. These insights can help businesses design targeted marketing strategies and personalized rewards.
