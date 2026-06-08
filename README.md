@@ -32,3 +32,9 @@ The goal of this project is to group customers into different clusters so that b
 ## Results
 
 The K-Means algorithm successfully segmented customers into different groups based on spending behavior and transaction patterns. These insights can help businesses design targeted marketing strategies and personalized rewards.
+
+## Elbow Method
+
+The Elbow Method was used to determine the optimal number of clusters for K-Means clustering.
+
+![Elbow Method](elbow_method.png)
